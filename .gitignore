@@ -1,3 +1,6 @@
 .env
-.translator_bot.db
-.translator_bot.sqbpro
+translator_bot.db
+translator_bot.sqbpro
+__pycache__
+venv
+.idea
