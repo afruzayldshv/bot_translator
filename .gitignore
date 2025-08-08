@@ -1,6 +1,6 @@
 .env
-translator_bot.db
 translator_bot.sqbpro
-__pycache__
-venv
+translator_bot.db
 .idea
+venv
+__pycache__/

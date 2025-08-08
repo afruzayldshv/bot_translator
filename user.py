@@ -55,8 +55,8 @@ def get_user_history(message:types.Message):
     if not translations:
         bot.send_message(chat_id, "You don't have any translations yet")
         return
-    for id,lang_from,lang_to,original,translated,_user_id in translations:
-        msg = f'<b>№:</b> {id}<b>\nFrom:</b> {lang_from}\n<b>To:</b> {lang_to}\n<b>Original text:</b> {message.text}\n<b>Translated text:</b> {translated}'
+    for _id,lang_from,lang_to,original,translated,_user_id in translations:
+        msg = f'<b>From:</b> {lang_from}\n<b>To:</b> {lang_to}\n<b>Original text:</b> {original}\n<b>Translated text:</b> {translated}'
         bot.send_message(chat_id,msg,reply_markup=delete_translation(id))
 
 @bot.callback_query_handler(func=lambda call:call.data.startswith('delete'))
