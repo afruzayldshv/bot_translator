@@ -56,4 +56,5 @@ def delete_user_translation(_id):
     sql='DELETE FROM translations where id=?;'
     cursor.execute(sql,(_id,))
     connection.commit()
+    connection.close()
 
